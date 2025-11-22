@@ -1,0 +1,19 @@
+{
+  "name": "epf-etf-tracker-backend",
+  "version": "1.0.0",
+  "description": "EPF & ETF Tracking System Backend",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3"
+  }
+}
